@@ -1,0 +1,21 @@
+transaction_id,date,customer_id,category,amount,payment_method,region,status
+TXN-1001,2026-01-03,C001,Software Subscription,1299.00,Card,North,Completed
+TXN-1002,2026-01-04,C002,Consulting,4800.00,Bank Transfer,West,Completed
+TXN-1003,2026-01-05,C003,Hardware,2300.00,Card,East,Completed
+TXN-1004,2026-01-07,C004,Support,650.00,Card,South,Completed
+TXN-1005,2026-01-09,C005,Software Subscription,1299.00,Card,North,Completed
+TXN-1006,2026-01-10,C006,Consulting,5250.00,Bank Transfer,West,Completed
+TXN-1007,2026-01-12,C007,Training,1900.00,Card,East,Completed
+TXN-1008,2026-01-14,C008,Support,700.00,Card,South,Completed
+TXN-1009,2026-01-15,C009,Hardware,2800.00,Card,North,Completed
+TXN-1010,2026-01-18,C010,Software Subscription,1299.00,Card,West,Completed
+TXN-1011,2026-01-19,C011,Consulting,6100.00,Bank Transfer,East,Completed
+TXN-1012,2026-01-20,C012,Refund,-650.00,Card,South,Refunded
+TXN-1013,2026-01-22,C013,Training,2100.00,Card,North,Completed
+TXN-1014,2026-01-23,C014,Support,720.00,Card,West,Completed
+TXN-1015,2026-01-25,C015,Hardware,3100.00,Card,East,Completed
+TXN-1016,2026-01-26,C016,Software Subscription,1299.00,Card,South,Completed
+TXN-1017,2026-01-27,C017,Consulting,4550.00,Bank Transfer,North,Completed
+TXN-1018,2026-01-28,C018,Chargeback,-1299.00,Card,West,Failed
+TXN-1019,2026-01-29,C019,Training,1750.00,Card,East,Completed
+TXN-1020,2026-01-30,C020,Support,680.00,Card,South,Completed
